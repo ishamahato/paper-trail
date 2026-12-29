@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <defs>
+    <linearGradient id="papertrail-glass" x2="1" y2="1">
+      <stop stop-color="#6c8de1"/>
+      <stop offset="1" stop-color="#6551b7"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="39" height="39" rx="10.5" fill="url(#papertrail-glass)" stroke="#fff" stroke-opacity=".55"/>
+  <g fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m10 16 10-5 10 5-10 5-10-5Z"/>
+    <path d="m10 21 10 5 10-5M10 26l10 5 10-5"/>
+  </g>
+</svg>
